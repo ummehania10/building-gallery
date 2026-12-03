@@ -213,4 +213,13 @@ header{
     }
 
    }
+
+      @media(max-width: 48rem){
+        .gallery-header h2{
+            font-size: 2rem;
+        }
+        .gallery-header p{
+            font-size: 1rem;
+        }
+      }
   
